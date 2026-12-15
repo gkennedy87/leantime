@@ -2814,6 +2814,7 @@ min-width: 1200px
         transition: transform 0.25s ease;
         overflow-y: auto;
         overflow-x: hidden;
+        background: var(--accent1);
     }
 
     .mainwrapper.menuopen .leftpanel {
